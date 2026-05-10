@@ -4,9 +4,8 @@
 **Integrantes:**
 | Nome | RM |
 |------|----|
-| [Nome 1] | XXXXX |
-| [Nome 2] | XXXXX |
-| [Nome 3] | XXXXX |
+| Felipe Carlos Abreu | RM559476 |
+| Gabriel dos Santos Teixeira | RM97233 |
 
 ---
 
